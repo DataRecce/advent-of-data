@@ -1,0 +1,7 @@
+raw_data
+"1,alice,100.00,2024-12-01"
+"2,bob,50.50,2024-12-01"
+"{""order_id"": 3, ""customer_id"": ""charlie"", ""amount"": 75.00, ""timestamp"": ""2024-12-02T10:30:00Z""}"
+"4,dana,200.00,2024-12-02"
+"5,eve,,2024-12-02"
+"{""order_id"": 6, ""customer_id"": ""frank"", ""amount"": 150.25, ""timestamp"": ""2024-12-03T14:45:00Z""}"

@@ -1,0 +1,15 @@
+version: 2
+models:
+  - name: stg_orders
+    description: "Cleaned orders from mixed CSV/JSON source"
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: customer_id
+        tests: [not_null]
+      - name: amount
+        tests: [not_null]
+      - name: source_format
+        tests:
+          - accepted_values:
+              values: ['legacy', 'json_v2']

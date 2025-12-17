@@ -1,0 +1,7 @@
+advent_of_data:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: 'advent_of_data.duckdb'
+      threads: 4

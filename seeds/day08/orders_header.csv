@@ -1,0 +1,4 @@
+order_id,customer_id,order_date,shipping_cost
+1,alice,2024-12-01,10.00
+2,bob,2024-12-01,5.00
+3,charlie,2024-12-02,15.00

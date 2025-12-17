@@ -1,0 +1,12 @@
+version: 2
+models:
+  - name: dim_users
+    description: "User dimension - renamed from customers"
+    columns:
+      - name: user_id
+        description: "Primary key (canonical)"
+      - name: customer_id
+        description: "DEPRECATED - use user_id instead"
+        meta:
+          deprecated: true
+          deprecation_date: "2025-01-01"

@@ -1,0 +1,7 @@
+order_id,customer_id,amount,order_date,status
+1,alice,100.00,2024-12-01,completed
+2,,50.50,2024-12-01,completed
+3,charlie,,2024-12-02,completed
+4,dana,200.00,2024-12-02,
+5,eve,150.00,,pending
+6,frank,75.00,2024-12-03,pending

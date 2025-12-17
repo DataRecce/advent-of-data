@@ -1,0 +1,8 @@
+version: 2
+models:
+  - name: stg_orders_deduped
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+  - name: duplicate_orders
+    description: "Orders that had duplicates"

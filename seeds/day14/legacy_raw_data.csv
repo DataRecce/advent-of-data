@@ -1,0 +1,7 @@
+id,cust,prod,qty,price,dt,stat
+1,alice,widget,2,50.00,2024-12-01,C
+2,bob,gadget,1,75.00,2024-12-01,C
+3,alice,widget,1,50.00,2024-12-02,P
+4,charlie,gizmo,3,25.00,2024-12-02,C
+5,bob,widget,2,50.00,2024-12-03,X
+6,alice,gadget,1,75.00,2024-12-03,C

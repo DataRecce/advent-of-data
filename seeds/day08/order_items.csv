@@ -1,0 +1,6 @@
+item_id,order_id,product,quantity,unit_price
+101,1,widget,2,25.00
+102,1,gadget,1,50.00
+103,2,widget,1,25.00
+104,3,gadget,3,50.00
+105,3,gizmo,1,75.00

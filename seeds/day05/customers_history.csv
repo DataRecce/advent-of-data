@@ -1,0 +1,5 @@
+customer_id,name,city,tier,effective_date
+1,alice,NYC,gold,2024-12-01
+1,alice,LA,gold,2024-12-05
+2,bob,CHI,silver,2024-12-01
+3,charlie,SEA,bronze,2024-12-01

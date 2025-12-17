@@ -1,0 +1,22 @@
+version: 2
+models:
+  - name: orders_contracted
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: order_id
+        data_type: integer
+        constraints:
+          - type: not_null
+          - type: primary_key
+      - name: customer_id
+        data_type: varchar
+        constraints:
+          - type: not_null
+      - name: amount
+        data_type: decimal(10,2)
+      - name: order_date
+        data_type: date
+      - name: status
+        data_type: varchar
